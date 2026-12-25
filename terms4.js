@@ -228,7 +228,27 @@ s:["exploratory-practice","reflective-practice","lesson-study"],r:["bur10"]},
 def:"The point in qualitative research at which further data or analysis is judged to add little that is new, often used to justify stopping data collection.",
 vi:"Sau người thứ 12, các cuộc phỏng vấn không mở thêm mã mới. Cần nêu đã xác định điều đó bằng cách nào.",
 c:"Câu “phỏng vấn đến khi bão hòa” mà không giải thích thì không có giá trị. Saunders và cộng sự (2018) chỉ ra khái niệm này được hiểu theo nhiều cách, cần nhất quán với câu hỏi và khung phân tích. Braun và Clarke (2021) cho rằng nó không hợp với reflexive TA.",
-s:["thematic-analysis","trustworthiness"],r:["sau18","bc21s"]}
+s:["thematic-analysis","trustworthiness"],r:["sau18","bc21s"]},
+{id:"achievement-test",t:"Achievement test",v:"Bài kiểm tra kết quả học tập",d:"ass",
+def:"A test that measures how far learners have attained the objectives or content of a particular course or program.",
+vi:"Bài thi cuối kỳ Nghe – Nói 3 hỏi “em đã học được những gì học phần này dạy?”, không hỏi “tiếng Anh của em ở bậc mấy?”.",
+c:"Điểm cao chưa chắc là năng lực cao. Nếu đề bám sát giáo trình mà giáo trình hay đề cương lại yếu, điểm số có thể gây hiểu lầm lớn. Vì vậy, nên đối chiếu đề với chuẩn đầu ra, không chỉ với nội dung đã dạy.",
+s:["proficiency-test", "progress-test", "washback", "validity"],r:["hug03", "pl24"]},
+{id:"proficiency-test",t:"Proficiency test",v:"Bài kiểm tra năng lực ngôn ngữ",d:"ass",
+def:"A test of what a person can do in a language, whatever course or training they have had.",
+vi:"VSTEP.3-5 và IELTS không cần biết thí sinh học giáo trình nào. Đề dựa trên mô tả năng lực, không dựa trên đề cương môn học.",
+c:"“Năng lực” không phải lúc nào cũng là năng lực chung: có bài đo khả năng dùng ngôn ngữ cho một mục đích cụ thể, chẳng hạn làm phiên dịch cho Liên Hợp Quốc. Dùng bài này để đánh giá hiệu quả một học phần ngắn cũng dễ sai, vì bài có thể không nhạy với phần vừa dạy.",
+s:["achievement-test", "vstep", "cefr", "standard-setting"],r:["hug03", "pl24"]},
+{id:"progress-test",t:"Progress test",v:"Bài kiểm tra tiến bộ",d:"ass",a:["Progress achievement test"],
+def:"A test given during a course to check learning of a limited part of it and to guide further teaching.",
+vi:"Sau Unit 3, giáo viên cho bài 20 phút về nội dung từ Unit 1 đến Unit 3 để biết phần nào cần dạy lại.",
+c:"Các tài liệu phân loại khác nhau. Hughes (2003) xem đây là một loại achievement test, bên cạnh bài cuối khóa; Richards và Schmidt (2002) tách riêng, xem đây là bài có phạm vi hẹp hơn. Bài này chỉ có tác dụng hình thành khi kết quả thật sự làm thay đổi việc dạy hoặc học.",
+s:["achievement-test", "formative-assessment", "self-assessment"],r:["hug03", "rs02"]},
+{id:"retrieval-practice",t:"Retrieval practice",v:"Chủ động gợi nhớ",d:"psy",x:["ski"],a:["Active recall", "Testing effect"],
+def:"Deliberately bringing information back from memory without looking at it, as a way of learning rather than only of checking learning.",
+vi:"Che cột nghĩa rồi tự nhớ từ, sau đó mới mở ra kiểm tra. Đọc đi đọc lại danh sách từ không phải là active recall. Với từ vựng tiếng nước ngoài đã nhớ được một lần, học lại không giúp nhớ lâu hơn, còn tự kiểm tra lặp lại thì giúp nhiều (Karpicke và Roediger, 2008).",
+c:"Nếu kiểm tra sau 5 phút, nhóm đọc lại nhớ tốt hơn; lợi thế của tự kiểm tra chỉ xuất hiện khi kiểm tra muộn hơn (Roediger và Karpicke, 2006). Người học vì thế dễ tưởng đọc lại hiệu quả hơn. Tổng hợp 222 nghiên cứu trong lớp học cho hiệu quả trung bình g = 0,499 (Yang và cộng sự, 2021). Khi học từ qua bài đọc, gợi nhớ không hơn việc suy nghĩa từ ngữ cảnh giàu thông tin (van den Broek và cộng sự, 2022).",
+s:["spaced-practice", "incidental-vocabulary", "formative-assessment"],r:["kr08", "rk06", "yang21", "vdb22"]}
 );
 for(const [k,ds] of Object.entries({elf:["soc"],"global-englishes":["soc"],"code-switching":["soc"],"native-speakerism":["soc"],register:["soc","cor"],"linguistic-relativity":["soc"],collocation:["cor"],colligation:["cor"],"lexical-density":["cor"],"academic-word-list":["cor"],"word-family":["cor"],"explicit-implicit-knowledge":["psl"],"reading-fluency":["psl"],"word-knowledge":["psl"],prototype:["psl"],"morpheme-order":["psl"],"morphological-awareness":["yle","psl"],"noticing-hypothesis":["psl"],"cognitive-load":["psl"],"minimal-pair":["yle"],emi:["soc"]})){const x=T.find(t=>t.id===k);x.x=[...new Set([...(x.x||[]),...ds])]}
 for(const x of T){x.x=x.x||[];x.a=x.a||[]}

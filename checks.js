@@ -105,8 +105,13 @@ affixation:[["a","Bauer và Nation: bảy mức phụ tố và các tiêu chí x
 "metacognitive-listening":[["a", "Vandergrift và Tafaghodtari: N = 106, người nghe yếu tiến bộ nhiều hơn."]],
 "critical-discourse-analysis":[["p", "Widdowson: lập luận phê phán cụ thể."]],
 "teacher-identity":[["a", "Varghese và cộng sự: ba khung lý thuyết, đề nghị cởi mở với nhiều khung."]],
-"saturation":[["p", "Saunders và cộng sự, Braun và Clarke (2021): đã xác nhận nhan đề, chưa đọc tóm tắt."]]
+"saturation":[["p", "Saunders và cộng sự, Braun và Clarke (2021): đã xác nhận nhan đề, chưa đọc tóm tắt."]],
+"achievement-test":[["s", "Hughes: bài dựa theo giáo trình có thể gây hiểu lầm nếu giáo trình hoặc đề cương yếu."]],
+"proficiency-test":[["a", "Hughes: nội dung không dựa theo khóa học; “thành thạo” có thể gắn với một mục đích cụ thể, như phiên dịch cho Liên Hợp Quốc.", "https://www.cambridge.org/core/books/testing-for-language-teachers/kinds-of-tests-and-testing/25A99C19F51CCCA2F4D64DABFEFFD31E"]],
+"progress-test":[["s", "Hughes xếp vào achievement test; Richards và Schmidt tách riêng, phạm vi hẹp hơn."]],
+"retrieval-practice":[["a", "Karpicke và Roediger: học lại không có tác dụng với việc nhớ về sau, kiểm tra lặp lại có tác dụng lớn.", "https://pubmed.ncbi.nlm.nih.gov/18276894/"], ["a", "Roediger và Karpicke: sau 5 phút nhóm đọc lại hơn, ở các bài kiểm tra muộn nhóm tự kiểm tra hơn.", "https://pubmed.ncbi.nlm.nih.gov/16507066/"], ["a", "Yang và cộng sự: 222 nghiên cứu, g = 0,499."], ["a", "Van den Broek và cộng sự: gợi nhớ không hơn suy nghĩa từ ngữ cảnh giàu thông tin.", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285746"]]
 };
+
 // Danh sách bản gốc cần: [nhóm, khóa nguồn hoặc văn bản, thuật ngữ, cần kiểm gì, liên kết mở]
 const NEED=[
 ["A","ful04","cefr","Tác giả phê phán cụ thể điều gì; có bàn cơ sở thụ đắc của các bậc không"],
@@ -145,5 +150,6 @@ const NEED=[
 ["A", "wid95", "critical-discourse-analysis", "Lập luận phê phán cụ thể"],
 ["A", "sau18", "saturation", "Các cách hiểu về độ bão hòa"],
 ["A", "bc21s", "saturation", "Lý do không hợp với reflexive TA"],
-["B", "spo04", "language-policy", "Phần thực hành, niềm tin và quản lý"]
+["B", "spo04", "language-policy", "Phần thực hành, niềm tin và quản lý"],
+["B", "hug03", "progress-test", "Chương 3: cách chia achievement test và progress test"]
 ];

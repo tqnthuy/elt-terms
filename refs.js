@@ -294,5 +294,12 @@ fai10:["Fairclough, N. (2010). *Critical discourse analysis: The critical study 
 tom14:["Tomlinson, C. A. (2014). *The differentiated classroom: Responding to the needs of all learners* (2nd ed.). ASCD.",1],
 scr11:["Scrivener, J. (2011). *Learning teaching: The essential guide to English language teaching* (3rd ed.). Macmillan.",1],
 bur10:["Burns, A. (2010). *Doing action research in English language teaching: A guide for practitioners*. Routledge.",1],
-qd2371:["Thủ tướng Chính phủ. (2025). *Quyết định số 2371/QĐ-TTg phê duyệt Đề án “Đưa tiếng Anh thành ngôn ngữ thứ hai trong trường học giai đoạn 2025 - 2035, tầm nhìn đến năm 2045”*.",1,"https://thuvienphapluat.vn/van-ban/Giao-duc/Decision-2371-QD-TTg-2025-Making-english-the-second-language-in-schools-during-2025-2035-project-682518.aspx"]
+qd2371:["Thủ tướng Chính phủ. (2025). *Quyết định số 2371/QĐ-TTg phê duyệt Đề án “Đưa tiếng Anh thành ngôn ngữ thứ hai trong trường học giai đoạn 2025 - 2035, tầm nhìn đến năm 2045”*.",1,"https://thuvienphapluat.vn/van-ban/Giao-duc/Decision-2371-QD-TTg-2025-Making-english-the-second-language-in-schools-during-2025-2035-project-682518.aspx"],
+hug03:["Hughes, A. (2003). *Testing for language teachers* (2nd ed.). Cambridge University Press.", 1, "https://doi.org/10.1017/CBO9780511732980"],
+pl24:["Phakiti, A., & Leung, C. (2024). *Assessment for language teaching*. Cambridge University Press.", 1, "https://doi.org/10.1017/9781108934091"],
+rs02:["Richards, J. C., & Schmidt, R. (2002). *Longman dictionary of language teaching and applied linguistics* (3rd ed.). Longman.", 1],
+kr08:["Karpicke, J. D., & Roediger, H. L., III. (2008). The critical importance of retrieval for learning. *Science, 319*(5865), 966–968.", 1, "https://doi.org/10.1126/science.1152408"],
+rk06:["Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255.", 1, "https://doi.org/10.1111/j.1467-9280.2006.01693.x"],
+vdb22:["van den Broek, G. S. E., Wesseling, E., Huijssen, L., Lettink, M., & van Gog, T. (2022). Vocabulary learning during reading: Benefits of contextual inferences versus retrieval opportunities. *Cognitive Science, 46*(4), Article e13135.", 1, "https://doi.org/10.1111/cogs.13135"],
+yang21:["Yang, C., Luo, L., Vadillo, M. A., Yu, R., & Shanks, D. R. (2021). Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review. *Psychological Bulletin, 147*(4), 399–435.", 1, "https://doi.org/10.1037/bul0000309"]
 };
