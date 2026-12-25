@@ -26,13 +26,14 @@ header{background:var(--plum);color:var(--on);padding:12px max(16px,calc((100vw 
 #top{display:flex;align-items:center;gap:8px}
 #top h1{flex:1;font:600 25px/1.15 Literata,Georgia,serif}#top h1 a{color:inherit;text-decoration:none}
 #top button{background:none;color:var(--on);border-color:#ffffff66;flex:none}
-#sb kbd{font:inherit;font-size:13px;opacity:.8;margin-left:14px}
+#top #sb{background:#ffe071;color:#21152b;border-color:#ffe071;font-weight:600}.ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;vertical-align:-.2em;margin-right:7px}
+#sb kbd{font:inherit;font-size:13px;font-weight:400;margin-left:12px}
 nav{display:flex;gap:2px;overflow-x:auto;margin-top:6px}
 nav button{flex:none;background:none;border:0;color:var(--on);border-radius:6px 6px 0 0;font-weight:600}
 nav button[aria-current=true]{background:var(--bg);color:var(--ink)}
 .ls{display:none}@media(max-width:600px){.lf{display:none}.ls{display:inline}#top{flex-wrap:wrap}#top h1{font-size:21px;flex:1 0 100%}#sb kbd{display:none}header{position:static}#top button{padding:8px 10px}}
 </style>
-<header><div id="top"><h1><a href="#view-home">Sổ tay thuật ngữ ELT</a></h1><button id="sb">Tìm<kbd id="kb">Ctrl K</kbd></button><button id="ab" aria-label="Giới thiệu">Giới thiệu</button><button id="lg" lang="en">English</button><button id="th">Sáng/tối</button></div>
+<header><div id="top"><h1><a href="#view-home">Sổ tay thuật ngữ ELT</a></h1><button id="sb"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="lf">Tìm thuật ngữ</span><span class="ls">Tìm</span><kbd id="kb">Ctrl K</kbd></button><button id="ab" aria-label="Giới thiệu">Giới thiệu</button><button id="lg" lang="en">English</button><button id="th">Sáng/tối</button></div>
 <nav aria-label="Các phần"><button data-v="home">Danh sách</button><button data-v="graph">Đồ thị</button><button data-v="drill">Luyện giải thích</button><button data-v="add">Thêm thuật ngữ</button><button data-v="about">Nguồn</button></nav></header>
 <style>
 #shell{max-width:1320px;margin:auto;display:grid;grid-template-columns:240px minmax(0,1fr);align-items:start}
@@ -44,6 +45,7 @@ main h2{font:600 clamp(28px,4vw,38px)/1.12 Literata,Georgia,serif;overflow-wrap:
 main h3{font-size:16px;margin:26px 0 6px}main p{margin:0 0 8px;max-width:70ch}
 #shell.wide{display:block}#shell.wide #side{display:none}
 @media(max-width:860px){#shell{display:block}#side{display:none}}
+#hs{display:flex;gap:8px;max-width:640px;margin:18px 0}#hs input{flex:1;min-height:50px;font-size:17px;border:2px solid var(--link)}#hs button{flex:none;font-weight:600;padding:8px 18px}
 #chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 #chips button{display:flex;gap:8px;align-items:center;font-size:15px;padding:6px 12px}
 #chips button[aria-pressed=true]{background:var(--mark);font-weight:600}#chips small{font-size:14px;opacity:.8}
@@ -57,6 +59,7 @@ main h3{font-size:16px;margin:26px 0 6px}main p{margin:0 0 8px;max-width:70ch}
 </style>
 <div id="shell"><aside id="side" aria-label="Tất cả thuật ngữ"></aside><main>
 <section id="home"><h2 id="hh">Thuật ngữ ELT và ngôn ngữ học ứng dụng</h2><p id="hd" style="margin-top:8px"></p>
+<form id="hs" role="search"><input id="hq" type="search" autocomplete="off" enterkeyhint="search" aria-label="Tìm bằng tiếng Anh, tiếng Việt hoặc tên tác giả" placeholder="Nhập thuật ngữ"><button class="main"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Tìm</span></button></form>
 <div id="chips" role="group" aria-label="Lọc theo lĩnh vực"></div>
 <div id="bar"><span id="cnt" class="meta" aria-live="polite"></span><div><label for="fil" class="meta">Hiển thị</label> <select id="fil"><option value="">Tất cả mục</option><option value="ok">Có nguồn đã đối chiếu</option><option value="unck">Chưa có nguồn đã đối chiếu</option><option value="weak">Tôi cần xem lại</option><option value="new">Tôi chưa tự đánh giá</option><option value="note">Có ghi chú của tôi</option><option value="own">Tôi tự thêm</option></select></div></div>
 <div id="cards"></div></section>
@@ -143,13 +146,13 @@ const BACK={};for(const x of T){const s=new Set(x.s);link(x.def+" "+x.vi+" "+x.c
 function sels(){const o=Object.keys(FD).map(k=>`<option value="${k}">${fln(k)}</option>`).join(""),a=$("ddom").value,b=$("fd").value;$("ddom").innerHTML=`<option value="">${_("Tất cả lĩnh vực")}</option>`+o;$("fd").innerHTML=o;$("ddom").value=a;$("fd").value=b||"sla"}
 function side(){$("side").innerHTML=all().map(x=>`<button data-id="${esc(x.id)}" aria-current="${view==="term"&&x.id===cur}">${esc(x.t)}</button>`).join("")}
 function home(){
- const f=$("fil").value,A=all();
+ const f=$("fil").value,A=all(),q=$("hq").value.trim();$("chips").hidden=$("hd").hidden=!!q;
  $("chips").innerHTML=Object.keys(FD).map(d=>`<button data-dom="${d}" aria-pressed="${sel.has(d)}">${dot(d)}${fln(d)}<small>${A.filter(x=>inD(x,d)).length}</small></button>`).join("")+(sel.size?`<button data-dom="">${_("Bỏ lọc")}</button>`:"");
- const one=sel.size===1?FD[[...sel][0]]:null;
+ const one=!q&&sel.size===1?FD[[...sel][0]]:null;
  $("hh").textContent=one?one[LG==="en"?1:0]:_("Thuật ngữ ELT và ngôn ngữ học ứng dụng");
  $("hd").textContent=one?(LG==="en"?"":one[1]+". ")+_(one[2]):_("{0} thuật ngữ song ngữ trong {1} lĩnh vực. Chọn một hoặc nhiều lĩnh vực để lọc.",T.length+own.length,Object.keys(FD).length);
- const a=A.filter(x=>(!sel.size||[...sel].some(d=>inD(x,d)))&&(!f||(f==="ok"?okN(x):f==="unck"?!okN(x):f==="weak"?note(x.id).level===0:f==="new"?note(x.id).level==null:f==="note"?!!note(x.id).note:x.own)));
- $("cnt").textContent=a.length?_("{0} mục",a.length):_("Không có mục nào khớp bộ lọc này.");
+ const a=(q?rank(q):A).filter(x=>(q||!sel.size||[...sel].some(d=>inD(x,d)))&&(!f||(f==="ok"?okN(x):f==="unck"?!okN(x):f==="weak"?note(x.id).level===0:f==="new"?note(x.id).level==null:f==="note"?!!note(x.id).note:x.own)));
+ $("cnt").textContent=a.length?_("{0} mục",a.length):q&&!f?_("Không tìm thấy. Thử từ khác."):_("Không có mục nào khớp bộ lọc này.");
  $("cards").innerHTML=a.map(x=>`<a href="#${esc(x.id)}"><b lang="en">${esc(x.t)}</b><span class="meta" lang="vi">${esc(x.v)}</span><p lang="en">${esc(x.def)}</p><span class="tags">${doms(x).map(d=>`<span>${dot(d)}${esc(fln(d))}</span>`).join("")}</span>${badge(x)}</a>`).join("");
 }
 const search=r=>"https://scholar.google.com/scholar?q="+encodeURIComponent(plain(r).slice(0,220));
@@ -174,8 +177,8 @@ function entry(){
  ${x.own&&canW?`<div class="row"><button id="ed">${_("Sửa mục này")}</button><button id="del">${_("Xóa mục này")}</button></div>`:""}`;
 }
 // tìm kiếm
-function find(){const q=fold($("q").value.trim()),w=q.split(/\s+/),k=x=>{const t=fold(x.t);return t===q||(x.a||[]).some(a=>fold(a)===q)?0:t.startsWith(q)?1:t.includes(q)?2:fold(x.v).includes(q)||(x.a||[]).some(a=>fold(a).includes(q))?3:4};
- hits=all().filter(x=>!q||w.every(p=>hay(x).includes(p)));if(q)hits.sort((x,y)=>k(x)-k(y));hits=hits.slice(0,30);si=0;drawHits()}
+const rank=s=>{const q=fold(s.trim()),w=q.split(/\s+/),k=x=>{const t=fold(x.t);return t===q||(x.a||[]).some(a=>fold(a)===q)?0:t.startsWith(q)?1:t.includes(q)?2:fold(x.v).includes(q)||(x.a||[]).some(a=>fold(a).includes(q))?3:4},h=all().filter(x=>!q||w.every(p=>hay(x).includes(p)));return q?h.sort((x,y)=>k(x)-k(y)):h};
+function find(){hits=rank($("q").value).slice(0,30);si=0;drawHits()}
 function drawHits(){$("sr").innerHTML=hits.map((x,i)=>`<li role="option" id="h${i}" data-hit="${esc(x.id)}" aria-selected="${i===si}"><b>${esc(x.t)}</b><small><span lang="vi">${esc(x.v)}</span> · ${esc(fln(x.d))}</small></li>`).join("")||`<li>${_("Không tìm thấy. Thử từ khác.")}</li>`;$("q").setAttribute("aria-activedescendant","h"+si);$("h"+si)?.scrollIntoView({block:"nearest"})}
 const openS=()=>{if(!$("ds").open)$("ds").showModal();$("q").value="";find();$("q").focus()};
 $("kb").textContent=/Mac|iPhone|iPad/.test(navigator.platform)?"⌘ K":"Ctrl K";
@@ -246,11 +249,12 @@ function lang(v,k){LG=v==="en"?"en":"vi";document.documentElement.lang=LG;docume
  $("fh").textContent=_(edit?"Sửa thuật ngữ":"Thêm thuật ngữ");for(const i of["fm","csvm","cnm"])$(i).textContent="";const y=scrollY,op=$("term").querySelector("details")?.open;show(view);if(op&&view==="term")$("term").querySelector("details").open=true;scrollTo(0,y)}
 document.addEventListener("click",async e=>{
  const h=e.target.closest("[data-hit]");if(h){$("ds").close();return open_(h.dataset.hit)}
+ if(e.target.closest("#top h1 a")){$("hq").value="";sel.clear();if(view==="home")home()}
  const b=e.target.closest("button");if(!b)return;
- if(b.dataset.v){if(b.dataset.v==="home")sel.clear();return go(b.dataset.v)}
+ if(b.dataset.v){if(b.dataset.v==="home"){sel.clear();$("hq").value=""}return go(b.dataset.v)}
  if(b.dataset.leg)return G.hi(b.dataset.leg);
  if(b.dataset.to)return $(b.dataset.to).scrollIntoView({block:"center"});
- if("dom"in b.dataset){const d=b.dataset.dom;if(view==="term")return to("field-"+d);if(!d)sel.clear();else sel.has(d)?sel.delete(d):sel.add(d);history.replaceState(null,"",sel.size===1?"#field-"+[...sel][0]:"#view-home");home();$("chips").querySelector(`[data-dom="${d}"]`)?.focus();return}
+ if("dom"in b.dataset){const d=b.dataset.dom;if(view==="term"){$("hq").value="";return to("field-"+d)}if(!d)sel.clear();else sel.has(d)?sel.delete(d):sel.add(d);history.replaceState(null,"",sel.size===1?"#field-"+[...sel][0]:"#view-home");home();$("chips").querySelector(`[data-dom="${d}"]`)?.focus();return}
  if(b.dataset.lv){const id=b.dataset.for;try{const p=save(id,{level:+b.dataset.lv,...(draft[id]!=null?{note:draft[id]}:{})});b.parentElement.querySelectorAll(".lv").forEach(y=>y.setAttribute("aria-pressed",y===b));await p}catch{b.textContent=_("Chưa lưu được")}return}
  if(b.dataset.id)return open_(b.dataset.id);
  const x=get(cur);
@@ -268,7 +272,9 @@ document.addEventListener("click",async e=>{
   try{await dl.save({filename:"so-tay-thuat-ngu-ELT.csv",data:"\ufeff"+rows.map(r=>r.map(c).join(",")).join("\r\n")});$("csvm").textContent=_("Đã tải.")}catch{$("csvm").textContent=_("Chưa tải được.")}}
  }});
 document.addEventListener("input",e=>{if(e.target.id==="nt"){draft[cur]=e.target.value;$("nm").textContent=_("Đang lưu…");clearTimeout(timer);timer=setTimeout(flush,900)}});
-$("fil").addEventListener("input",home);$("ddom").addEventListener("input",()=>{card=null;pick()});
+$("fil").addEventListener("input",home);$("hq").addEventListener("input",home);
+$("hs").addEventListener("submit",e=>{e.preventDefault();home();if($("hq").value.trim())$("hq").blur();else $("hq").focus()});
+$("ddom").addEventListener("input",()=>{card=null;pick()});
 $("f").addEventListener("submit",async e=>{e.preventDefault();const t=$("ft").value.trim();if(!t)return;if(!db||!ready||!canW){$("fm").textContent=_("Chưa kết nối được nơi lưu.");return}
  let id=edit||"my-"+(fold(t).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,50)||"term");if(!edit&&get(id))id+="-"+Date.now().toString(36);
  const o={t,v:$("fv").value.trim(),d:$("fd").value,def:$("fdef").value.trim(),vi:$("fvi").value.trim(),c:$("fc").value.trim(),src:$("fr").value.trim(),ck:$("fk").checked};
