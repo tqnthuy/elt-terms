@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><title>Sổ tay thuật ngữ ELT</title>
-<meta name="description" content="Sổ tay song ngữ Anh – Việt gồm 223 thuật ngữ giảng dạy tiếng Anh và ngôn ngữ học ứng dụng, có nguồn theo APA 7.">
+<meta name="description" content="Sổ tay song ngữ Anh – Việt gồm 225 thuật ngữ giảng dạy tiếng Anh và ngôn ngữ học ứng dụng, có nguồn theo APA 7.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Literata:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
@@ -159,7 +159,8 @@ const search=r=>"https://scholar.google.com/scholar?q="+encodeURIComponent(plain
 const refLi=r=>`<li>${ital(r)}<span class="src ${r[1]?"":"no"}">${r[1]?_("Đã đối chiếu"):_("Chưa đối chiếu")}</span>${r[3]?`<span class="meta" style="display:block">${_("Lưu ý:")} ${esc(_(r[3]))}</span>`:""}${r[2]?`<a href="${esc(r[2])}">${_("Mở nguồn")}</a>`:`<a href="${esc(search(r))}">${_("Tra trên Google Scholar")}</a>`}</li>`;
 const CL={g:"Khớp bản gốc",a:"Khớp tóm tắt của tác giả",s:"Theo nguồn khác trích lại",p:"Chưa đủ, cần bản gốc"},ckLi=c=>`<li>${esc(_(c[1]))}<span class="src ${c[0]==="p"?"no":""}">${_(CL[c[0]])}</span>${c[2]?`<a href="${esc(c[2])}">${_("Mở nguồn đã dùng")}</a>`:""}</li>`;
 const tx=x=>LG==="en"&&EN[x.id]&&!x.own?EN[x.id]:[x.vi,x.c];
-const body=x=>{const s=new Set,[vi,c]=tx(x);return `<p class="def" id="s-def" lang="en">${link(x.def,x.id,s)}</p>${vi?`<h3 id="s-vi">${_("Giải thích cho người học")}</h3><p>${link(vi,x.id,s)}</p>`:""}${c?`<h3 id="s-c">${_("Dễ hiểu sai và còn tranh luận")}</h3><p class="warn">${link(c,x.id,s)}</p>`:""}`};
+const para=h=>h.replace(/\n/g,"</p><p>").replace(/(<p>|^)(Ví dụ|Example|Bằng chứng|Evidence):/g,"$1<b>$2:</b>");
+const body=x=>{const s=new Set,[vi,c]=tx(x);return `<p class="def" id="s-def" lang="en">${link(x.def,x.id,s)}</p>${vi?`<h3 id="s-vi">${_("Giải thích cho người học")}</h3><p>${para(link(vi,x.id,s))}</p>`:""}${c?`<h3 id="s-c">${_("Dễ hiểu sai và còn tranh luận")}</h3><p class="warn">${link(c,x.id,s)}</p>`:""}`};
 const levels=id=>`<div class="row">${LV.map((l,i)=>`<button class="lv" data-lv="${i}" data-for="${esc(id)}" aria-pressed="${note(id).level===i}" ${ready&&canW?"":"disabled"}>${_(l)}</button>`).join("")}</div>`;
 const btns=ids=>`<div class="row">${ids.map(get).filter(Boolean).map(y=>`<button data-id="${esc(y.id)}">${esc(y.t)}</button>`).join("")}</div>`;
 function entry(){

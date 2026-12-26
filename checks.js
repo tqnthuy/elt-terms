@@ -109,7 +109,9 @@ affixation:[["a","Bauer và Nation: bảy mức phụ tố và các tiêu chí x
 "achievement-test":[["s", "Hughes: bài dựa theo giáo trình có thể gây hiểu lầm nếu giáo trình hoặc đề cương yếu."]],
 "proficiency-test":[["a", "Hughes: nội dung không dựa theo khóa học; “thành thạo” có thể gắn với một mục đích cụ thể, như phiên dịch cho Liên Hợp Quốc.", "https://www.cambridge.org/core/books/testing-for-language-teachers/kinds-of-tests-and-testing/25A99C19F51CCCA2F4D64DABFEFFD31E"]],
 "progress-test":[["s", "Hughes xếp vào achievement test; Richards và Schmidt tách riêng, phạm vi hẹp hơn."]],
-"retrieval-practice":[["a", "Karpicke và Roediger: học lại không có tác dụng với việc nhớ về sau, kiểm tra lặp lại có tác dụng lớn.", "https://pubmed.ncbi.nlm.nih.gov/18276894/"], ["a", "Roediger và Karpicke: sau 5 phút nhóm đọc lại hơn, ở các bài kiểm tra muộn nhóm tự kiểm tra hơn.", "https://pubmed.ncbi.nlm.nih.gov/16507066/"], ["a", "Yang và cộng sự: 222 nghiên cứu, g = 0,499."], ["a", "Van den Broek và cộng sự: gợi nhớ không hơn suy nghĩa từ ngữ cảnh giàu thông tin.", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285746"]]
+"retrieval-practice":[["a", "Karpicke và Roediger: học lại không có tác dụng với việc nhớ về sau, kiểm tra lặp lại có tác dụng lớn.", "https://pubmed.ncbi.nlm.nih.gov/18276894/"], ["a", "Roediger và Karpicke: sau 5 phút nhóm đọc lại hơn, ở các bài kiểm tra muộn nhóm tự kiểm tra hơn.", "https://pubmed.ncbi.nlm.nih.gov/16507066/"], ["a", "Yang và cộng sự: 222 nghiên cứu, g = 0,499."], ["a", "Van den Broek và cộng sự: gợi nhớ không hơn suy nghĩa từ ngữ cảnh giàu thông tin.", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9285746"]],
+"placement-test":[["s", "Hughes: bài thành công nhất được soạn cho hoàn cảnh cụ thể; bài mua sẵn cần hợp chương trình."], ["a", "Green và Weir: 1.070 người học; nghi ngờ giá trị chẩn đoán của bài ngữ pháp làm nhanh."], ["g", "Liao: n = 100; ở nhóm trung cấp, tương quan không có ý nghĩa thống kê.", "https://link.springer.com/article/10.1186/s40468-022-00181-6"]],
+"diagnostic-test":[["g", "Alderson và cộng sự: người dùng bài chẩn đoán, không phải bài kiểm tra; chẩn đoán gắn với biện pháp (tr. 255–256).", "https://core.ac.uk/download/18322248.pdf"], ["g", "Alderson và cộng sự: phê phán việc rút thông tin chẩn đoán từ bài năng lực (tr. 236–237).", "https://core.ac.uk/download/18322248.pdf"]]
 };
 
 // Danh sách bản gốc cần: [nhóm, khóa nguồn hoặc văn bản, thuật ngữ, cần kiểm gì, liên kết mở]
@@ -151,5 +153,5 @@ const NEED=[
 ["A", "sau18", "saturation", "Các cách hiểu về độ bão hòa"],
 ["A", "bc21s", "saturation", "Lý do không hợp với reflexive TA"],
 ["B", "spo04", "language-policy", "Phần thực hành, niềm tin và quản lý"],
-["B", "hug03", "progress-test", "Chương 3: cách chia achievement test và progress test"]
+["B", "hug03", "progress-test", "Chương 3: cách phân loại và mô tả các loại bài kiểm tra"]
 ];

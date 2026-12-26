@@ -301,5 +301,9 @@ rs02:["Richards, J. C., & Schmidt, R. (2002). *Longman dictionary of language te
 kr08:["Karpicke, J. D., & Roediger, H. L., III. (2008). The critical importance of retrieval for learning. *Science, 319*(5865), 966–968.", 1, "https://doi.org/10.1126/science.1152408"],
 rk06:["Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255.", 1, "https://doi.org/10.1111/j.1467-9280.2006.01693.x"],
 vdb22:["van den Broek, G. S. E., Wesseling, E., Huijssen, L., Lettink, M., & van Gog, T. (2022). Vocabulary learning during reading: Benefits of contextual inferences versus retrieval opportunities. *Cognitive Science, 46*(4), Article e13135.", 1, "https://doi.org/10.1111/cogs.13135"],
-yang21:["Yang, C., Luo, L., Vadillo, M. A., Yu, R., & Shanks, D. R. (2021). Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review. *Psychological Bulletin, 147*(4), 399–435.", 1, "https://doi.org/10.1037/bul0000309"]
+yang21:["Yang, C., Luo, L., Vadillo, M. A., Yu, R., & Shanks, D. R. (2021). Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review. *Psychological Bulletin, 147*(4), 399–435.", 1, "https://doi.org/10.1037/bul0000309"],
+abh15:["Alderson, J. C., Brunfaut, T., & Harding, L. (2015). Towards a theory of diagnosis in second and foreign language assessment: Insights from professional practice across diverse fields. *Applied Linguistics, 36*(2), 236–260.", 1, "https://doi.org/10.1093/applin/amt046"],
+gw04:["Green, A. B., & Weir, C. J. (2004). Can placement tests inform instructional decisions? *Language Testing, 21*(4), 467–494.", 1, "https://doi.org/10.1191/0265532204lt293oa"],
+lee15:["Lee, Y.-W. (2015). Diagnosing diagnostic language assessment. *Language Testing, 32*(3), 299–316.", 1, "https://doi.org/10.1177/0265532214565387"],
+liao22:["Liao, Y.-F. (2022). Using the English GSAT for placement into EFL classes: Accuracy and validity concerns. *Language Testing in Asia, 12*, Article 31.", 1, "https://doi.org/10.1186/s40468-022-00181-6"]
 };
